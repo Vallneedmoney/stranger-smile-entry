@@ -6,8 +6,8 @@
 
 Entry for the [make.fun bounty "One sentence that makes a stranger smile"](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083).
 
-`main.py` (Python standard library only) writes one sentence — 124 bytes, well under the 280-character gate — to `/output/entry.txt`:
+`main.py` (Python standard library only) writes one sentence — 132 bytes, well under the 280-character gate — to `/output/entry.txt`:
 
-> I told the barista my name was 'Champion' so she'd shout it across the café, and for three seconds I actually believed her.
+> I named my Wi-Fi 'Free Hugs', my neighbour knocked twice, and every Tuesday at six we share tea and argue about whose cat is fatter.
 
 Run it with `python3 main.py`. The output is byte-identical on every run.
